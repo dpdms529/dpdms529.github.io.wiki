@@ -4,3 +4,5 @@
 
 ![minimal-mistakes](https://github.com/dpdms529/dpdms529.github.io/assets/60471550/85e39e2f-cc31-43ae-b5bc-9adebe8f9915)
 
+![디렉터리 구조](https://github.com/dpdms529/dpdms529.github.io/assets/60471550/013e51b2-d74d-402f-9606-f3c7bb5b58b3)
+
