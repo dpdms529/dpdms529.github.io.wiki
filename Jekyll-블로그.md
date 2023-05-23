@@ -30,3 +30,12 @@
 
 ![Pages 설정](https://github.com/dpdms529/dpdms529.github.io/assets/60471550/05b14c12-219e-48ed-a522-d60271d18f1d)
 
+# 블로그 설정
+![subtitle](https://github.com/dpdms529/dpdms529.github.io/assets/60471550/86ecf302-d09e-4d96-a218-8d2470e19021)
+
+![logo](https://github.com/dpdms529/dpdms529.github.io/assets/60471550/8dae64c7-c304-47cc-9ef3-cf13e2438f3e)
+
+![masthead_title](https://github.com/dpdms529/dpdms529.github.io/assets/60471550/d627a9a1-bb02-4689-8e0c-ba219d0bed65)
+
+
+
