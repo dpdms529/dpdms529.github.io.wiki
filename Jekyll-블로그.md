@@ -10,3 +10,6 @@
 
 ![repository clone](https://github.com/dpdms529/dpdms529.github.io/assets/60471550/12e045f1-d93b-4491-923e-4c49a015842b)
 
+![jekyll 블로그](https://github.com/dpdms529/dpdms529.github.io/assets/60471550/237c1862-f882-4a67-a7a4-f6e3bb32f6b1)
+
+
