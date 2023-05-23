@@ -14,5 +14,6 @@
 # Github Actions로 배포
 ![Github Actions](https://github.com/dpdms529/dpdms529.github.io/assets/60471550/eaeba9d4-6f1b-4b83-bfb1-17c60387e45d)
 
+![github-pages.yml](https://github.com/dpdms529/dpdms529.github.io/assets/60471550/59cbca0b-d699-4a7f-8ce2-8b0e11ee8fa5)
 
 
