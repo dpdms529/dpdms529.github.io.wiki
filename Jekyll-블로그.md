@@ -16,4 +16,17 @@
 
 ![github-pages.yml](https://github.com/dpdms529/dpdms529.github.io/assets/60471550/c9321d3d-571f-4c93-be9f-dd7467c4752f)
 
+![token 설정](https://github.com/dpdms529/dpdms529.github.io/assets/60471550/efe70843-59d3-4531-b63d-23caf3a1dcf3)
+
+![token 생성](https://github.com/dpdms529/dpdms529.github.io/assets/60471550/0b999a41-edfd-434b-870e-7bb0a0653102)
+
+![secret 등록](https://github.com/dpdms529/dpdms529.github.io/assets/60471550/7224431f-819e-4a89-877d-d9b3b8957afe)
+
+![secret 설정](https://github.com/dpdms529/dpdms529.github.io/assets/60471550/476313b7-fc42-4e8d-b1c3-7c6443b80e98)
+
+![workflow](https://github.com/dpdms529/dpdms529.github.io/assets/60471550/20fdb4b6-23d8-4b6f-babc-86406ea31cde)
+
+![gh-pages](https://github.com/dpdms529/dpdms529.github.io/assets/60471550/64d6b8f4-de76-48ce-a8e9-b0f569224e73)
+
+![Pages 설정](https://github.com/dpdms529/dpdms529.github.io/assets/60471550/05b14c12-219e-48ed-a522-d60271d18f1d)
 
