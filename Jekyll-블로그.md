@@ -37,6 +37,9 @@
 
 ![masthead_title](https://github.com/dpdms529/dpdms529.github.io/assets/60471550/d627a9a1-bb02-4689-8e0c-ba219d0bed65)
 
-![name](https://github.com/dpdms529/dpdms529.github.io/assets/60471550/4d3adb86-ae21-43be-a100-8882a8aa6530)
+![author](https://github.com/dpdms529/dpdms529.github.io/assets/60471550/89b00003-85c1-4694-8c2b-e39cbae7c0bb)
+
+![footer](https://github.com/dpdms529/dpdms529.github.io/assets/60471550/d5540121-a21a-4817-82f1-f0b3f045117b)
+
 
 
